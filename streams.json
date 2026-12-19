@@ -1,22 +1,16 @@
 {
   "streams": {
-    "https://stream04.xyz/libre/live1.php?stream=disney5": {
-      "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney5/index.m3u8?ip=200.127.24.170&token=1877bbe2088719f414f703b8b2bf2ad8255bad58-0f-1797743300-1797689300",
-      "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:38:28.594Z"
-    },
     "https://stream04.xyz/libre/live1.php?stream=espn2": {
       "name": "ESPN 2",
-      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?ip=200.127.24.170&token=93f80882bbe0d60db14791cbcb138cd3c2a937b4-34-1797743311-1797689311",
+      "url": "https://khala.futvivosk.com/global/espn2/index.m3u8?ip=200.127.24.170&token=a1d8d6e4d81285c291ff8c65b33b993bcf033d45-2f-1797745364-1797691364",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:38:35.716Z"
+      "updatedAt": "2026-12-19T17:12:48.583Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney16": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney16/index.m3u8?ip=200.127.24.170&token=bcd691772bb23a9a73bf07d9c8c772f586a0cb57-01-1797743318-1797689318",
+      "url": "https://khala.futvivosk.com/global/disney16/index.m3u8?ip=200.127.24.170&token=2c71c052bb5b3c250c394ba53303d9ea0107c708-cb-1797745354-1797691354",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:38:41.722Z"
+      "updatedAt": "2026-12-19T17:12:41.135Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney19": {
       "name": "Disney+",
@@ -26,159 +20,135 @@
     },
     "https://stream04.xyz/libre/live1.php?stream=espn3": {
       "name": "ESPN 3",
-      "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?ip=200.127.24.170&token=ebce670d27bf310f262ca1a162002fc7b611fe2b-b7-1797743332-1797689332",
+      "url": "https://khala.futvivosk.com/global/espn3/index.m3u8?ip=200.127.24.170&token=cc65647aacb43cebd3f7c6618fc6f6e6fae92f80-e2-1797745402-1797691402",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:38:55.514Z"
-    },
-    "https://stream04.xyz/libre/live1.php?stream=disney6": {
-      "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney6/index.m3u8?ip=200.127.24.170&token=102440d8b0ed68b31520ac6a386ce14a3cb607d0-74-1797743338-1797689338",
-      "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:01.482Z"
-    },
-    "https://stream04.xyz/libre/live1.php?stream=disney7": {
-      "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney7/index.m3u8?ip=200.127.24.170&token=93a120eb3d5d5592b6d8948a8f1435a63ddc384c-5b-1797743344-1797689344",
-      "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:07.308Z"
-    },
-    "https://stream04.xyz/libre/live1.php?stream=disney8": {
-      "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney8/index.m3u8?ip=200.127.24.170&token=5ce99c1310c1b679eacba1d0e1a43cc093e2ad7b-df-1797743349-1797689349",
-      "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:13.227Z"
-    },
-    "https://stream04.xyz/libre/live1.php?stream=disney9": {
-      "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney9/index.m3u8?ip=200.127.24.170&token=81a169e35dd1a8e4ca125f536d66a84b04063175-ca-1797743355-1797689355",
-      "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:19.125Z"
+      "updatedAt": "2026-12-19T17:13:25.734Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney18": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney18/index.m3u8?ip=200.127.24.170&token=8ea62f29c14a8164a90f1a84e627ab84f3f65c31-ca-1797743361-1797689361",
+      "url": "https://khala.futvivosk.com/global/disney18/index.m3u8?ip=200.127.24.170&token=81ef517e713fc1b83e5c242cd3b34f3767124878-90-1797745408-1797691408",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:25.322Z"
+      "updatedAt": "2026-12-19T17:13:31.855Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espn5": {
       "name": "ESPN 5",
-      "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?ip=200.127.24.170&token=063405d79a84e894d7fc899787a68891bedd60af-3d-1797743481-1797689481",
+      "url": "https://khala.futvivosk.com/global/espn5/index.m3u8?ip=200.127.24.170&token=591e43477b91a8ea3e3555b6333ff840e9bc7256-dd-1797745528-1797691528",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:24.967Z"
+      "updatedAt": "2026-12-19T17:15:32.361Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=fox1ar": {
       "name": "FOX Sports AR",
-      "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?ip=200.127.24.170&token=1364be0044c379b9b161849c1c9e7a40ddf786a9-3c-1797743367-1797689367",
+      "url": "https://khala.futvivosk.com/global/fox1ar/index.m3u8?ip=200.127.24.170&token=dce2ad4c0f5c6ddf7c1d86c4264e81b2309839eb-5d-1797745414-1797691414",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:30.972Z"
+      "updatedAt": "2026-12-19T17:13:37.503Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espn": {
       "name": "ESPN",
-      "url": "https://khala.futvivosk.com/global/espn/index.m3u8?ip=200.127.24.170&token=c982078ef2bdde9da0a99e3d564236fe8cec7b14-f3-1797743379-1797689379",
+      "url": "https://khala.futvivosk.com/global/espn/index.m3u8?ip=200.127.24.170&token=07d1ba3dd6693eaf11ee674bb1e09097987f141d-3d-1797745426-1797691426",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:42.421Z"
+      "updatedAt": "2026-12-19T17:13:49.669Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espnar": {
       "name": "ESPN AR",
-      "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?ip=200.127.24.170&token=37933e93247f2ad256a1013bede80aeeac67f359-72-1797743403-1797689403",
+      "url": "https://khala.futvivosk.com/global/espnar/index.m3u8?ip=200.127.24.170&token=0bf0ce002b6a075ad6d5b2063434d7213b5d5069-56-1797745449-1797691449",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:07.084Z"
+      "updatedAt": "2026-12-19T17:14:13.734Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=universo": {
       "name": "Universo",
-      "url": "https://khala.futvivosk.com/global/universo/index.m3u8?ip=200.127.24.170&token=ab69f16b3dc34a020c50ee6777819aee7033ab77-8f-1797743390-1797689390",
+      "url": "https://khala.futvivosk.com/global/universo/index.m3u8?ip=200.127.24.170&token=047cc5f8689051a6e736e9e86d3d11ef955dd9a0-56-1797745438-1797691438",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:53.834Z"
+      "updatedAt": "2026-12-19T17:14:01.514Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney10": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney10/index.m3u8?ip=200.127.24.170&token=6f217be638fc01e798094ada6eb7daf6705c0231-a7-1797743373-1797689373",
+      "url": "https://khala.futvivosk.com/global/disney10/index.m3u8?ip=200.127.24.170&token=54d162e81b606c23970d0628723535d82cf224bd-97-1797745420-1797691420",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:36.858Z"
+      "updatedAt": "2026-12-19T17:13:43.933Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney11": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney11/index.m3u8?ip=200.127.24.170&token=ff2a022d3cf719eacad964767ddcd29fd3280c0c-86-1797743385-1797689385",
+      "url": "https://khala.futvivosk.com/global/disney11/index.m3u8?ip=200.127.24.170&token=fc598d0920169968525f6504a88adcdf8598da4f-13-1797745432-1797691432",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:39:48.417Z"
+      "updatedAt": "2026-12-19T17:13:55.744Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney12": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney12/index.m3u8?ip=200.127.24.170&token=c4809c81498330e1ca70107fcd3947b3ba007782-ce-1797743397-1797689397",
+      "url": "https://khala.futvivosk.com/global/disney12/index.m3u8?ip=200.127.24.170&token=e8fd54a9b776338ec63fe575db0c7ca01ffb351d-f3-1797745444-1797691444",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:00.662Z"
+      "updatedAt": "2026-12-19T17:14:07.177Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney17": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney17/index.m3u8?ip=200.127.24.170&token=6b552b8ea03e7de37025cefa8771f160e67361c6-fe-1797743409-1797689409",
+      "url": "https://khala.futvivosk.com/global/disney17/index.m3u8?ip=200.127.24.170&token=a216b80fbd7fc5db681a98f7070c5752bd724288-d2-1797745456-1797691456",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:12.640Z"
+      "updatedAt": "2026-12-19T17:14:19.998Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=telemundo": {
       "name": "Telemundo",
-      "url": "https://khala.futvivosk.com/global/telemundo/index.m3u8?ip=200.127.24.170&token=4e3e6d7ab67435d35f25949d189b90fa6fce2877-7a-1797743415-1797689415",
+      "url": "https://khala.futvivosk.com/global/telemundo/index.m3u8?ip=200.127.24.170&token=1e73299c2621747f83700fed61666b51a072c02c-d7-1797745462-1797691462",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:18.781Z"
+      "updatedAt": "2026-12-19T17:14:26.335Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=dsports": {
       "name": "DSports",
-      "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?ip=200.127.24.170&token=4c02b76b940474bba60b02162f9c04731c18d18d-25-1797743426-1797689426",
+      "url": "https://khala.futvivosk.com/global/dsports/index.m3u8?ip=200.127.24.170&token=981a6b8d863bdf9282266dd7dc975cec265dd1fd-11-1797745474-1797691474",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:30.179Z"
+      "updatedAt": "2026-12-19T17:14:37.870Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=dsportspe": {
       "name": "DSports PE",
-      "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?ip=200.127.24.170&token=9a47a5a3e0287845aee4d047ea1fc30d1850a005-72-1797743432-1797689432",
+      "url": "https://khala.futvivosk.com/global/dsportspe/index.m3u8?ip=200.127.24.170&token=3fb52c08a9773adc06037ce7a7daf6d9bec1d872-3b-1797745480-1797691480",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:36.084Z"
+      "updatedAt": "2026-12-19T17:14:43.413Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney13": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney13/index.m3u8?ip=200.127.24.170&token=65afb031aa1936694de0f1d3ffb0f02bcae655e6-92-1797743421-1797689421",
+      "url": "https://khala.futvivosk.com/global/disney13/index.m3u8?ip=200.127.24.170&token=1bd81adf7700cbf09cbf0c52123232ef7a7faca6-9b-1797745468-1797691468",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:24.203Z"
+      "updatedAt": "2026-12-19T17:14:31.859Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney20": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney20/index.m3u8?ip=200.127.24.170&token=2cb6ebf4b2bc1a99be13046bf99aeac16b154315-b7-1797743438-1797689438",
+      "url": "https://khala.futvivosk.com/global/disney20/index.m3u8?ip=200.127.24.170&token=127137d2b649657581b6e97c06ceac4bb33c8db6-73-1797745486-1797691486",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:41.910Z"
+      "updatedAt": "2026-12-19T17:14:49.498Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espndeportes": {
       "name": "ESPN Deportes",
-      "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=200.127.24.170&token=b2e8cc646cef352ad4d07f1d83d4e527c7178c13-b4-1797743444-1797689444",
+      "url": "https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=200.127.24.170&token=89f7e45f55f47c17b341f2db2502814f7559e45b-a9-1797745492-1797691492",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:47.419Z"
+      "updatedAt": "2026-12-19T17:14:55.082Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espnplus1": {
       "name": "ESPN+",
-      "url": "https://khala.futvivosk.com/global/espnplus1/index.m3u8?ip=200.127.24.170&token=4cb87da8d9e958782d8b5f5a7650a80ed2be9057-ca-1797743450-1797689450",
+      "url": "https://khala.futvivosk.com/global/espnplus1/index.m3u8?ip=200.127.24.170&token=aeb43b54e29af232a92a2fa27250ae962b12bfb9-9a-1797745498-1797691498",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:53.961Z"
+      "updatedAt": "2026-12-19T17:15:01.293Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney14": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney14/index.m3u8?ip=200.127.24.170&token=e62dd85f7efb3f1e4379f9b6b5477bb4fca7dd67-f0-1797743456-1797689456",
+      "url": "https://khala.futvivosk.com/global/disney14/index.m3u8?ip=200.127.24.170&token=0beb23127d0237c6a5fe0a64ac4c4210a08c8039-15-1797745503-1797691503",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:40:59.539Z"
+      "updatedAt": "2026-12-19T17:15:07.139Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney15": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney15/index.m3u8?ip=200.127.24.170&token=d7e3bc93fbe8c5337082519934ade388f82e5102-55-1797743462-1797689462",
+      "url": "https://khala.futvivosk.com/global/disney15/index.m3u8?ip=200.127.24.170&token=303fe874d71f9c4fc2b10eef1dbe98eb65da4cbd-cc-1797745509-1797691509",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:05.706Z"
+      "updatedAt": "2026-12-19T17:15:12.729Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=fox_deportes_usa": {
       "name": "FOX Deportes USA",
-      "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?ip=200.127.24.170&token=ed9285345af25fe98645284ffd2f1f7a6522fc23-ee-1797743468-1797689468",
+      "url": "https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?ip=200.127.24.170&token=10708cbe76a5bd4606666f45f4c8086195ec4288-11-1797745515-1797691515",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:12.736Z"
+      "updatedAt": "2026-12-19T17:15:19.180Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=winplus": {
       "name": "Win Sports +",
-      "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?ip=200.127.24.170&token=13c7efdb3bbf18d52c9390ac2b07170ee25790df-a6-1797743475-1797689475",
+      "url": "https://khala.futvivosk.com/global/winplus/index.m3u8?ip=200.127.24.170&token=14de367aecafa657213ec526f3e19828823b24d0-c9-1797745521-1797691521",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:18.639Z"
+      "updatedAt": "2026-12-19T17:15:25.498Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=espnpremium": {
       "name": "ESPN Premium",
@@ -188,46 +158,46 @@
     },
     "https://stream04.xyz/libre/live1.php?stream=tntsports": {
       "name": "TNT Sports",
-      "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?ip=200.127.24.170&token=7a78d445d173fbea03f0be43b821ba06fe3961b0-53-1797743493-1797689493",
+      "url": "https://khala.futvivosk.com/global/tntsports/index.m3u8?ip=200.127.24.170&token=7ae0c884e0a692c9698aaaff139afa76c987423b-9f-1797745566-1797691566",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:36.503Z"
+      "updatedAt": "2026-12-19T17:16:09.861Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=disney21": {
       "name": "Disney+",
-      "url": "https://khala.futvivosk.com/global/disney21/index.m3u8?ip=200.127.24.170&token=0fa99e8de2a046e6ad3c7c9fa14e25651615ebee-14-1797743499-1797689499",
+      "url": "https://khala.futvivosk.com/global/disney21/index.m3u8?ip=200.127.24.170&token=949e0b78b8221505b086c9de28bac876ae158282-ec-1797745573-1797691573",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:42.172Z"
+      "updatedAt": "2026-12-19T17:16:16.468Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=vix1": {
       "name": "VIX +",
-      "url": "https://khala.futvivosk.com/global/vix1/index.m3u8?ip=200.127.24.170&token=23f61c695e697ba4f673d2512d6fcfa9c5db92e8-a8-1797743505-1797689505",
+      "url": "https://khala.futvivosk.com/global/vix1/index.m3u8?ip=200.127.24.170&token=dac863808e27ba3adbd48f644a65a3199a9f00c0-b1-1797745579-1797691579",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:47.973Z"
+      "updatedAt": "2026-12-19T17:16:22.524Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=nba1": {
       "name": "NBA League Pass 1",
-      "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?ip=200.127.24.170&token=553033981a827d4563947d5e431540ed29f651c2-f1-1797743510-1797689510",
+      "url": "https://khala.futvivosk.com/global/nba1/index.m3u8?ip=200.127.24.170&token=7569bd588456d2f2b4cea425ef445d299d563fa5-1e-1797745585-1797691585",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:53.936Z"
+      "updatedAt": "2026-12-19T17:16:28.101Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=nba2": {
       "name": "NBA League Pass 2",
-      "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?ip=200.127.24.170&token=002c329178fa78e5e9260dbb7e7bb4b4362bdbe2-33-1797743516-1797689516",
+      "url": "https://khala.futvivosk.com/global/nba2/index.m3u8?ip=200.127.24.170&token=095db5c25f35ff783386f42317eb340145968544-9e-1797745590-1797691590",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:41:59.927Z"
+      "updatedAt": "2026-12-19T17:16:34.520Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=nba3": {
       "name": "NBA League Pass 3",
-      "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?ip=200.127.24.170&token=9ca247a7509907d3284e666abd5c67565ad7b0ed-7b-1797743522-1797689522",
+      "url": "https://khala.futvivosk.com/global/nba3/index.m3u8?ip=200.127.24.170&token=2ccba495b75416a9212580f496ea302d5784577b-dc-1797745597-1797691597",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:42:05.423Z"
+      "updatedAt": "2026-12-19T17:16:40.519Z"
     },
     "https://stream04.xyz/libre/live1.php?stream=nba4": {
       "name": "NBA League Pass 4",
-      "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?ip=200.127.24.170&token=894cffe3004ddca081bbabd0d314509d3f745853-06-1797743528-1797689528",
+      "url": "https://khala.futvivosk.com/global/nba4/index.m3u8?ip=200.127.24.170&token=a2eb05136e679dba30f32fea36a92ce45ac9385f-7d-1797745603-1797691603",
       "referer": "https://streamxhd.life/",
-      "updatedAt": "2026-12-19T16:42:11.255Z"
+      "updatedAt": "2026-12-19T17:16:46.748Z"
     }
   },
-  "lastUpdated": "2026-12-19T16:42:12.810Z"
+  "lastUpdated": "2026-12-19T17:16:48.363Z"
 }
